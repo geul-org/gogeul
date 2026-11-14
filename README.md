@@ -220,4 +220,4 @@ Issues and pull requests are welcome. Run `go build ./...`, `go vet ./...` and `
 
 ## License
 
-The project's own work in this repository is dedicated to the public domain under [CC0 1.0](LICENSE). Third-party components (Go modules, embedded JavaScript) keep their own licenses; see [NOTICE](NOTICE).
+The code in this repository is under the [MIT License](LICENSE). Data and documents the GEUL project produced are CC0 1.0 (see [NOTICE](NOTICE)). Third-party components (Go modules, embedded JavaScript) keep their own licenses; see [NOTICE](NOTICE).
